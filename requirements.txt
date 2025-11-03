@@ -1,0 +1,8 @@
+datasets==3.1.0
+Fraction==2.2.0
+jsonlines==4.0.0
+matplotlib==3.9.3
+seaborn==0.13.2
+torch==2.5.1+cu121
+tqdm==4.67.1
+transformers==4.47.0
